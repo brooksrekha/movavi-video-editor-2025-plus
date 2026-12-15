@@ -75,3 +75,4 @@ Yes. Start screen capture, then open the Audio Recorder from the toolbar and arm
 Movavi and Movavi Video Editor are trademarks of Movavi Software Limited. Windows 10 and Windows 11 are trademarks of Microsoft Corporation. This page describes release content for the 2025 Plus edition; feature availability and behavior can differ between builds and editions.
 
 <!-- m:057ecbe2b0 -->
+
